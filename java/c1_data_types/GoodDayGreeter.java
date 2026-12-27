@@ -1,3 +1,5 @@
+package c1_data_types;
+
 import java.util.Scanner;
 public class GoodDayGreeter {
     public static void main(String[] args) {

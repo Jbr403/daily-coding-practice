@@ -1,3 +1,4 @@
+package c1_data_types;
 import java.util.Scanner;
 public class KmtoMiles {
     public static  void main(String[] args) {

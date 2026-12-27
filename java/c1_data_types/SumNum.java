@@ -1,3 +1,4 @@
+package c1_data_types;
 // Wap to find the sum of three numbers in Java.
 
 import java.util.Scanner;
